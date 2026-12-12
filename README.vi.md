@@ -89,7 +89,7 @@ Mặc định gRPC lắng nghe tại `127.0.0.1:50051`. Muốn chạy giao diệ
 - FastAPI tùy chọn: `POST /api/v1/scoring/read`, `POST /api/v1/scoring/test`, `GET /health`, triển khai trong `app/api/` và `app/main.py`.
 - Nhận dạng: `app/services/answer_detection.py`.
 - Mẫu tọa độ: `app/services/coordinate_templates/`.
-- Python protobuf stub sinh tại `generated/scoring/`; mã proto gốc dùng chung nằm trong repository tích hợp. Xem [PROTO_SOURCE.md](PROTO_SOURCE.md) và `scripts/generate_grpc_stubs.ps1` để sinh lại stub.
+- Python protobuf stub sinh tại `generated/scoring/`; mã proto gốc dùng chung nằm trong repository tích hợp. Stub hiện tại đặt tên field 3 là `student_uuid`, còn proto chuẩn đặt tên `student_code`; xem [PROTO_SOURCE.md](PROTO_SOURCE.md) trước khi sinh lại vì cần cập nhật constructor trong service đồng thời với stub.
 
 ## Giới hạn và đánh giá
 

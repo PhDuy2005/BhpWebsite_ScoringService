@@ -89,7 +89,7 @@ Raw rectified pages and annotated debug images are written under `scoring-servic
 - Optional FastAPI: `POST /api/v1/scoring/read`, `POST /api/v1/scoring/test`, and `GET /health`, implemented in `app/api/` and `app/main.py`.
 - Recognition: `app/services/answer_detection.py`.
 - Coordinate templates: `app/services/coordinate_templates/`.
-- Generated Python protobuf stubs: `generated/scoring/`; shared source proto is in the integration repository. See [PROTO_SOURCE.md](PROTO_SOURCE.md) and `scripts/generate_grpc_stubs.ps1` to regenerate stubs.
+- Generated Python protobuf stubs: `generated/scoring/`; shared source proto is in the integration repository. The checked-in stub currently names payload field 3 `student_uuid`, while the canonical proto names it `student_code`; see [PROTO_SOURCE.md](PROTO_SOURCE.md) before regeneration because the service constructor must be updated with the stubs.
 
 ## Limitations and evaluation
 
